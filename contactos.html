@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="shortcut icon" href="img/conamulogo.jpg" type="image/x-icon">
+</head>
+</head>
+<body>
+    
+    <!-- NAVEGADOR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase text-success" href="index.html">
+                <i class="bi bi-leaf-fill me-2"></i>Conamu
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-bold text-success" aria-current="page" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <!-- ENCABEZADO DE PÁGINA -->
+    <header class="py-5 text-center">
+        <div class="container">
+            <h1 class="fw-bold text-uppercase">Contáctanos</h1>
+            <p class="lead text-muted">¿Tienes consultas, pedidos especiales o deseas reservar una mesa? Escríbenos aquí.</p>
+        </div>
+    </header>
+
+  <!-- SECCIÓN PRINCIPAL -->
+    <section class="pb-5">
+        <div class="container">
+            <div class="row g-4">
+                
+                <!-- COLUMNA IZQUIERDA FORMULARIO  -->
+                <div class="col-12 col-lg-7">
+                    <div class="bg-white border rounded p-4 h-100 shadow-sm">
+                        <h2 class="h4 fw-bold mb-4">Envíanos un mensaje</h2>
+                        
+                        <form action="#" method="post">
+                            <div class="row g-3">
+
+                                <div class="col-12 col-md-6">
+                                    <label for="nombreCompleto" class="form-label">Nombre completo</label>
+                                    <input type="text" class="form-control" id="nombreCompleto" name="nombre" placeholder="Ej. Ana Torres" required>
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="correoElectronico" class="form-label">Correo electrónico</label>
+                                    <input type="email" class="form-control" id="correoElectronico" name="correo" placeholder="nombre@dominio.com" required>
+                                </div>
+
+                                <div class="col-12">
+                                    <label for="motivoConsulta" class="form-label">Motivo de consulta</label>
+                                    <select class="form-select" id="motivoConsulta" name="motivo" required>
+                                        <option value="" selected disabled>Seleccione una opción...</option>
+                                        <option value="pedido">Pedido / Delivery</option>
+                                        <option value="reserva">Reserva de mesa</option>
+                                        <option value="catering">Pedidos corporativos / Catering</option>
+                                        <option value="consulta">Consulta general</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="mensajeUsuario" class="form-label">Mensaje</label>
+                                    <textarea class="form-control" id="mensajeUsuario" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="aceptoTerminos" required>
+                                        <label class="form-check-label small text-muted" for="aceptoTerminos">
+                                        Acepto los términos y condiciones.
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 pt-2">
+                                    <button type="submit" class="btn btn-success me-2">
+                                        <i class="bi bi-send-fill me-1"></i>Enviar consulta
+                                    </button>
+                                    <button type="reset" class="btn btn-outline-danger">Limpiar</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    </div>
+
+                    <!-- COLUMNA DERECHA: DATOS DEL LOCAL -->
+                    <div class="col-12 col-lg-5">
+                    <div class="bg-white border rounded p-4 h-100 shadow-sm d-flex flex-column justify-content-between">
+                        <div>
+                            <h2 class="h4 fw-bold mb-3">Información de Conamu</h2>
+                            <p class="text-muted small mb-4">Estamos listos para atenderte en nuestro local o coordinar tus pedidos saludables del día.</p>
+
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-3">
+                                <i class="bi bi-geo-alt-fill text-success me-2"></i>
+                                <strong>Dirección:</strong> Av. Los Olivos 425, Miraflores, Lima
+                                </li>
+                                <li class="mb-3">
+                                <i class="bi bi-telephone-fill text-success me-2"></i>
+                                <strong>Teléfono:</strong> (01) 458-9210
+                                </li>
+                                <li class="mb-0">
+                                <i class="bi bi-clock-fill text-success me-2"></i>
+                                <strong>Horario:</strong> Lun - Dom de 8:00 a. m. a 9:00 p. m.
+                                </li>
+                            </ul>
+                        </div>
+
+                        <img src="img/contactanos.jpg" alt="Local de comida saludable Conamu" class="img-fluid rounded">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+  <!-- FOOTER COMPARTIDO -->
+    <footer class="bg-dark text-white text-center py-3 mt-4">
+        <div class="container">
+        <p class="mb-0 small">Conamu — Comida fresca y natural todos los días</p>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>l
